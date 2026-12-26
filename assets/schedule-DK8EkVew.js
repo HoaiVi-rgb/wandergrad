@@ -1,0 +1,1 @@
+var e=(e,t)=>e.find(({days:e})=>e.includes(t));function t(t,n,r){return e(t,n)?.stops.filter(({from:e})=>e<=r).at(-1)||(e(t,(n+7-1)%7)?.stops.at(-1)??null)}export{t as n,e as t};
